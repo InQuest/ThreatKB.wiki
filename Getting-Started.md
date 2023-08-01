@@ -29,4 +29,4 @@ It's best to run the application and it's Python virtualenv within a screen sess
 ----
 #### Installation Complete
 
-ThreatKB is now running. To learn more about this project, explore the [wiki](#).
+ThreatKB is now running. To learn more about this project, explore the [wiki](https://github.com/InQuest/ThreatKB/wiki).
