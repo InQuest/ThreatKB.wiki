@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Running ThreatKB  
 
 It's best to run the application and it's Python virtualenv within a screen session to ensure ThreatKB continues to run.
