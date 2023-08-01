@@ -1,5 +1,3 @@
-# Documentation
-
 ### Release Logic  
 
 Releases are controlled by artifact states. States are configurable in the States admin section. There are 4 kinds of states:
